@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pledge to the Back Deck | Candler Park Golf Trust</title>
+    <meta name="description" content="Make a non-binding pledge toward a new back deck at Candler Park Golf Course, the first community project of the Candler Park Golf Trust.">
+    <link rel="canonical" href="https://candlerparkgolftrust.com/pledge">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://candlerparkgolftrust.com/pledge">
+    <meta property="og:title" content="Pledge to the Back Deck | Candler Park Golf Trust">
+    <meta property="og:description" content="Help build a new back deck at Candler Park Golf Course. Make a non-binding pledge today.">
+    <meta property="og:image" content="https://candlerparkgolftrust.com/public/img/gallery-3.webp">
+    <meta property="og:site_name" content="Candler Park Golf Trust">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg">
+    <link rel="alternate icon" href="/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-green: #2C4A34;
+            --secondary-green: #4A6B53;
+            --accent-orange: #D67D3E;
+            --accent-gold: #E8B95F;
+            --text-dark: #222222;
+            --text-light: #555555;
+            --off-white: #F9F8F4;
+            --white: #ffffff;
+            --max-width: 1100px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--off-white);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'Merriweather', serif; font-weight: 700; line-height: 1.2; }
+        p { margin-bottom: 1.25rem; color: var(--text-light); }
+        a { color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: var(--accent-orange);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            border: 2px solid var(--accent-orange);
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover { background-color: transparent; color: var(--accent-orange); }
+        .btn:disabled { opacity: 0.6; cursor: wait; }
+
+        /* NAV */
+        nav {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(44, 74, 52, 0.97);
+            padding: 0.9rem 0;
+        }
+        nav .container { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        .nav-logo { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
+        .nav-logo img { height: 44px; width: auto; }
+        .nav-logo span { font-family: 'Merriweather', serif; font-weight: 700; color: var(--white); letter-spacing: 1px; }
+        .nav-back { color: rgba(255,255,255,0.85); font-size: 0.85rem; font-weight: 500; text-transform: uppercase; text-decoration: none; }
+        .nav-back:hover { color: var(--accent-gold); }
+
+        /* HERO */
+        .hero {
+            color: var(--white);
+            background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.6)), url('/public/img/gallery-3.webp');
+            background-size: cover;
+            background-position: center;
+            padding: 6rem 0 4rem;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+        .hero .lede { font-size: 1.2rem; color: rgba(255,255,255,0.92); max-width: 720px; margin: 0 auto 2.5rem; }
+
+        /* METER */
+        .meter-card {
+            background: var(--white);
+            color: var(--text-dark);
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+            text-align: left;
+        }
+        .meter-numbers { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .meter-raised { font-family: 'Merriweather', serif; font-size: 2rem; font-weight: 700; color: var(--primary-green); }
+        .meter-goal { font-weight: 600; color: var(--text-light); }
+        .meter-track { height: 18px; background: #e8e5dc; border-radius: 9px; overflow: hidden; }
+        .meter-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--secondary-green), var(--accent-orange)); border-radius: 9px; transition: width 1.2s ease; }
+        .meter-sub { margin: 0.75rem 0 0; font-size: 0.9rem; }
+        .meter-card .btn { margin-top: 1.5rem; width: 100%; text-align: center; }
+
+        /* SECTIONS */
+        section { padding: 4.5rem 0; }
+        section.white { background: var(--white); }
+        .section-title { text-align: center; margin-bottom: 2.5rem; }
+        .section-title h2 { font-size: 2.2rem; color: var(--primary-green); margin-bottom: 0.75rem; }
+        .section-title p { font-family: 'Merriweather', serif; font-style: italic; font-size: 1.1rem; color: var(--accent-orange); margin: 0; }
+
+        .plan-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
+        .plan-grid img { border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+        .plan-grid h3 { color: var(--primary-green); font-size: 1.5rem; margin-bottom: 1rem; }
+        .check-list { list-style: none; margin: 0 0 1.5rem; border-left: 4px solid var(--accent-orange); padding-left: 1.25rem; }
+        .check-list li { margin-bottom: 0.75rem; font-weight: 500; }
+
+        .phases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .phase { background: var(--white); border-radius: 8px; padding: 2rem; border-top: 4px solid var(--primary-green); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .phase.now { border-top-color: var(--accent-orange); }
+        .phase .tag { font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-orange); }
+        .phase h3 { color: var(--primary-green); font-size: 1.2rem; margin: 0.4rem 0 0.75rem; }
+        .phase p { margin: 0; }
+
+        /* FORM */
+        .form-wrap { max-width: 760px; margin: 0 auto; background: var(--white); border-radius: 8px; padding: 2.5rem; box-shadow: 0 5px 20px rgba(0,0,0,0.06); }
+        .field { margin-bottom: 1.5rem; }
+        .field label, .field legend { display: block; font-weight: 600; color: var(--text-dark); margin-bottom: 0.4rem; }
+        .field .hint { font-size: 0.85rem; color: var(--text-light); margin: -0.2rem 0 0.5rem; }
+        .req { color: var(--accent-orange); }
+        input[type=text], input[type=email], input[type=tel], textarea {
+            width: 100%; padding: 0.8rem 1rem; font: inherit; border: 1px solid #cfcabd; border-radius: 4px; background: #fdfcf9;
+        }
+        input:focus, textarea:focus { outline: 2px solid var(--accent-gold); border-color: var(--accent-gold); }
+        textarea { min-height: 100px; resize: vertical; }
+        .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        fieldset { border: none; }
+
+        .amount-input { position: relative; }
+        .amount-input span { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-weight: 600; color: var(--text-light); }
+        .amount-input input { padding-left: 2rem; font-size: 1.2rem; font-weight: 600; }
+        .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+        .chip { border: 1px solid var(--secondary-green); background: transparent; color: var(--primary-green); padding: 0.4rem 0.9rem; border-radius: 20px; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+        .chip:hover, .chip.active { background: var(--primary-green); color: var(--white); }
+
+        .options label { display: flex; align-items: flex-start; gap: 0.6rem; font-weight: 500; margin-bottom: 0.5rem; cursor: pointer; }
+        .options input { margin-top: 0.35rem; accent-color: var(--primary-green); }
+        .options small { display: block; color: var(--text-light); font-weight: 400; }
+
+        .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+        .form-error { color: #a33; font-weight: 600; margin-top: 1rem; display: none; }
+        .form-success { display: none; text-align: center; padding: 2rem 0; }
+        .form-success h3 { color: var(--primary-green); font-size: 1.8rem; margin-bottom: 1rem; }
+
+        /* FINE PRINT */
+        .fine-print { max-width: 760px; margin: 0 auto; }
+        .fine-print h3 { color: var(--primary-green); font-size: 1.1rem; margin: 1.75rem 0 0.5rem; }
+        .fine-print p { margin-bottom: 0.5rem; }
+        .fine-print a { color: var(--primary-green); font-weight: 600; }
+
+        footer { background: #1a2e20; color: rgba(255,255,255,0.6); padding: 3rem 1rem; text-align: center; font-size: 0.9rem; }
+        footer p { color: inherit; margin-bottom: 0.5rem; }
+        footer a { color: rgba(255,255,255,0.85); }
+
+        @media (max-width: 768px) {
+            .hero { padding: 4rem 0 3rem; }
+            .hero h1 { font-size: 2.1rem; }
+            .hero .lede { font-size: 1rem; }
+            .meter-raised { font-size: 1.6rem; }
+            .plan-grid, .phases, .row-2 { grid-template-columns: 1fr; }
+            .form-wrap { padding: 1.75rem 1.25rem; }
+            .nav-logo span { font-size: 0.85rem; }
+            section { padding: 3rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="/" class="nav-logo">
+                <img src="/public/logos/event-logo.png" alt="Candler Park Golf Trust logo">
+                <span>CANDLER PARK GOLF TRUST</span>
+            </a>
+            <a href="/" class="nav-back">&larr; Home</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Help Build the Back Deck</h1>
+            <p class="lede">Our first community project is a new deck behind the clubhouse: a place to sit after a round, host the Golf Classic, and gather with neighbors. Pledge your support today, and we'll follow up when we can accept gifts.</p>
+
+            <div class="meter-card" aria-live="polite">
+                <div class="meter-numbers">
+                    <span class="meter-raised" id="meterRaised">$0 pledged</span>
+                    <span class="meter-goal">Goal: $50,000</span>
+                </div>
+                <div class="meter-track" role="progressbar" aria-label="Pledges toward the $50,000 goal" aria-valuemin="0" aria-valuemax="50000" aria-valuenow="0" id="meterTrack">
+                    <div class="meter-fill" id="meterFill"></div>
+                </div>
+                <p class="meter-sub" id="meterSub">Be one of the first neighbors to pledge.</p>
+                <a href="#pledge" class="btn">Make a Pledge</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+    <section class="white">
+        <div class="container plan-grid">
+            <div>
+                <img src="/public/img/gallery-1.webp" alt="Candler Park Golf Course under autumn trees" loading="lazy">
+            </div>
+            <div>
+                <h3>What the deck is for</h3>
+                <p>The back of the clubhouse should be the neighborhood's front porch. Today it's an afterthought. The deck turns it into a place people actually want to be.</p>
+                <ul class="check-list">
+                    <li>Room for about 75 to 100 people, sized for the Golf Classic's shotgun start.</li>
+                    <li>A place for coffee mornings, pop ups, and birthday parties.</li>
+                    <li>Designed so a snack bar, stage, and other later phases can plug in.</li>
+                </ul>
+                <p>We're working with a local builder on a design and with the City on approvals. We'll share the drawings here as soon as they're ready.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Where this goes</h2>
+                <p>Start small, prove it works, then go big.</p>
+            </div>
+            <div class="phases">
+                <div class="phase now">
+                    <span class="tag">Now</span>
+                    <h3>The back deck</h3>
+                    <p>Raise $50,000 in pledges, finalize the design and City approvals, and build.</p>
+                </div>
+                <div class="phase">
+                    <span class="tag">Next</span>
+                    <h3>Clubhouse and grounds</h3>
+                    <p>Landscaping, playability fixes, and more reasons to gather: coffee, food, events, and kids' programs.</p>
+                </div>
+                <div class="phase">
+                    <span class="tag">Long term</span>
+                    <h3>A renewed course</h3>
+                    <p>A redesigned clubhouse and course, planned with the City, that stays public, affordable, and walkable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pledge" class="white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Make a Pledge</h2>
+                <p>Non-binding. No payment today.</p>
+            </div>
+
+            <div class="form-wrap">
+                <form id="pledgeForm" novalidate>
+                    <div class="row-2">
+                        <div class="field">
+                            <label for="name">Name <span class="req">*</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email <span class="req">*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    </div>
+
+                    <div class="field">
+                        <label for="amount">Pledge amount <span class="req">*</span></label>
+                        <p class="hint">Any amount helps. Enter your own, or pick a starting point.</p>
+                        <div class="amount-input">
+                            <span>$</span>
+                            <input type="text" id="amount" name="amount" inputmode="decimal" placeholder="1,000" required>
+                        </div>
+                        <div class="chips" id="chips">
+                            <button type="button" class="chip" data-amount="250">$250</button>
+                            <button type="button" class="chip" data-amount="500">$500</button>
+                            <button type="button" class="chip" data-amount="1000">$1,000</button>
+                            <button type="button" class="chip" data-amount="5000">$5,000</button>
+                            <button type="button" class="chip" data-amount="10000">$10,000</button>
+                            <button type="button" class="chip" data-amount="25000">$25,000</button>
+                        </div>
+                    </div>
+
+                    <fieldset class="field options">
+                        <legend>Recognition <span class="req">*</span></legend>
+                        <label><input type="radio" name="recognition" value="Name OK" checked> You may list my name with other supporters later</label>
+                        <label><input type="radio" name="recognition" value="Anonymous"> Keep my pledge anonymous</label>
+                    </fieldset>
+
+                    <fieldset class="field options">
+                        <legend>I'd like to help with</legend>
+                        <label><input type="checkbox" name="committees" value="Facility master plan"> Facility master plan <small>The deck, clubhouse, and grounds</small></label>
+                        <label><input type="checkbox" name="committees" value="Golf and agronomy"> Golf and agronomy <small>Course conditions, design, and programs</small></label>
+                        <label><input type="checkbox" name="committees" value="Community"> Community <small>Events, pop ups, volunteers, and outreach</small></label>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="note">Anything else?</label>
+                        <textarea id="note" name="note" placeholder="Matching gifts, company sponsorship, a question for us..."></textarea>
+                    </div>
+
+                    <div class="hp" aria-hidden="true">
+                        <label for="website">Website</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="field options">
+                        <label><input type="checkbox" id="ack" name="ack" required> I understand this pledge is non-binding and no payment is collected today. <span class="req">*</span></label>
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn" style="width: 100%;">Submit My Pledge</button>
+                    <p class="form-error" id="formError" role="alert"></p>
+                </form>
+
+                <div class="form-success" id="formSuccess">
+                    <h3>Thank you!</h3>
+                    <p>Your pledge is in. We'll be in touch when we're ready to accept gifts, and before then with updates on the design and the open house.</p>
+                    <a href="/" class="btn">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container fine-print">
+            <div class="section-title">
+                <h2>The fine print</h2>
+            </div>
+            <h3>Is my pledge binding?</h3>
+            <p>No. A pledge tells us what you intend to give so we can plan and show the City there's real support. You can change or withdraw it at any time by emailing us.</p>
+            <h3>When will you ask for the money?</h3>
+            <p>When the Trust can accept gifts directly and the project is ready to move. We'll email you first with the final plan and how to give.</p>
+            <h3>Is it tax deductible?</h3>
+            <p>Candler Park Golf Trust, Inc. is a Georgia nonprofit corporation (EIN 43-2521789), and our application for 501(c)(3) status is with the IRS. A pledge itself is not a deduction. Gifts are deductible to the extent the law allows once they're made, and we'll confirm our status with you before we collect anything.</p>
+            <h3>Who sees my information?</h3>
+            <p>Only the Trust's board. We never share or sell it. We won't list your name publicly unless you said we may.</p>
+            <h3>Want to give today?</h3>
+            <p>Until our 501(c)(3) is approved, Park Pride is our fiscal sponsor. <a href="/#donate">See how to give through Park Pride.</a> Questions or a larger gift? Email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a>.</p>
+        </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Candler Park Golf Trust. All rights reserved.</p>
+            <p>Candler Park Golf Trust, Inc. is a Georgia nonprofit corporation. EIN 43-2521789.</p>
+            <p><a href="/">candlerparkgolftrust.com</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Google Apps Script web app that records pledges in the Trust's pledge sheet.
+        const PLEDGE_API = 'PLEDGE_API_URL';
+        const GOAL = 50000;
+
+        const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+
+        function renderMeter(total, count) {
+            const pct = Math.min(100, (total / GOAL) * 100);
+            document.getElementById('meterRaised').textContent = fmt(total) + ' pledged';
+            document.getElementById('meterFill').style.width = pct + '%';
+            document.getElementById('meterTrack').setAttribute('aria-valuenow', Math.round(total));
+            document.getElementById('meterSub').textContent = count > 0
+                ? count + (count === 1 ? ' neighbor has' : ' neighbors have') + ' pledged. ' + Math.round(pct) + '% of the way there.'
+                : 'Be one of the first neighbors to pledge.';
+        }
+
+        async function loadTotal() {
+            if (!PLEDGE_API.startsWith('https://')) return;
+            try {
+                const res = await fetch(PLEDGE_API + '?action=total');
+                const data = await res.json();
+                if (typeof data.total === 'number') renderMeter(data.total, data.count || 0);
+            } catch (e) { /* meter stays at its default */ }
+        }
+
+        function parseAmount(v) {
+            const n = parseFloat(String(v).replace(/[^0-9.]/g, ''));
+            return isFinite(n) ? n : 0;
+        }
+
+        document.getElementById('chips').addEventListener('click', e => {
+            const chip = e.target.closest('.chip');
+            if (!chip) return;
+            document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+            chip.classList.add('active');
+            document.getElementById('amount').value = Number(chip.dataset.amount).toLocaleString('en-US');
+        });
+
+        document.getElementById('amount').addEventListener('input', () => {
+            document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+        });
+
+        document.getElementById('pledgeForm').addEventListener('submit', async e => {
+            e.preventDefault();
+            const form = e.target;
+            const err = document.getElementById('formError');
+            const btn = document.getElementById('submitBtn');
+            err.style.display = 'none';
+
+            const amount = parseAmount(form.amount.value);
+            const problems = [];
+            if (!form.name.value.trim()) problems.push('your name');
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())) problems.push('a valid email');
+            if (amount < 1) problems.push('a pledge amount');
+            if (!form.ack.checked) problems.push('the non-binding acknowledgment');
+            if (problems.length) {
+                err.textContent = 'Please add ' + problems.join(', ') + '.';
+                err.style.display = 'block';
+                return;
+            }
+
+            const payload = {
+                name: form.name.value.trim(),
+                email: form.email.value.trim(),
+                phone: form.phone.value.trim(),
+                amount: amount,
+                recognition: form.recognition.value,
+                committees: [...form.querySelectorAll('input[name=committees]:checked')].map(c => c.value),
+                note: form.note.value.trim(),
+                website: form.website.value,
+                page: location.href
+            };
+
+            btn.disabled = true;
+            btn.textContent = 'Sending...';
+            try {
+                const res = await fetch(PLEDGE_API, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+                if (!data.ok) throw new Error(data.error || 'failed');
+                form.style.display = 'none';
+                document.getElementById('formSuccess').style.display = 'block';
+                if (typeof data.total === 'number') renderMeter(data.total, data.count || 0);
+            } catch (e2) {
+                err.textContent = 'Something went wrong sending your pledge. Please try again, or email candlerparkgolftrust@gmail.com.';
+                err.style.display = 'block';
+                btn.disabled = false;
+                btn.textContent = 'Submit My Pledge';
+            }
+        });
+
+        loadTotal();
+    </script>
+</body>
+</html>

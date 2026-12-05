@@ -531,6 +531,25 @@
             border: 1px solid rgba(44, 74, 52, 0.1);
         }
 
+        .board-role {
+            display: block;
+            font-weight: 500;
+            font-size: 0.8rem;
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .founders-label {
+            font-weight: 600;
+            color: var(--primary-green);
+            margin-bottom: 0;
+        }
+
+        .board-list-founders {
+            margin-top: 1rem;
+        }
+
         /* --- GET INVOLVED & DONATE --- */
         .action-section {
             display: grid;
@@ -840,7 +859,8 @@
                 <a href="#vision" onclick="closeMenu()">Vision</a>
                 <a href="#timeline" onclick="closeMenu()">Timeline</a>
                 <a href="#get-involved" onclick="closeMenu()">Get Involved</a>
-                <a href="#donate" class="donate-nav-btn" onclick="closeMenu()">Donate</a>
+                <a href="#donate" onclick="closeMenu()">Donate</a>
+                <a href="/pledge" class="donate-nav-btn" onclick="closeMenu()">Pledge</a>
             </div>
         </div>
     </nav>
@@ -851,7 +871,7 @@
             <h1>Candler Park Golf Trust</h1>
             <h3>Neighborhood stewards of Atlanta’s most accessible golf course</h3>
             <p>A community-led effort to restore, reimagine, and care for the historic 9-hole Candler Park Golf Course in partnership with the City of Atlanta. Our goal is simple: keep this course public, welcoming, and thriving for the next 100 years.</p>
-            <a href="#donate" class="btn">Help Us Build It</a>
+            <a href="/pledge" class="btn">Pledge to the Back Deck</a>
         </div>
     </header>
 
@@ -930,22 +950,22 @@
                 <div class="timeline-item left">
                     <div class="content">
                         <h3>Now</h3>
-                        <p>Formalize Candler Park Golf Trust as a nonprofit (501c3 pending).</p>
-                        <p>Continue annual Candler Park Golf Classic fundraisers.</p>
-                        <p><strong>First Capital Project:</strong> Redesigned back patio in partnership with the city.</p>
+                        <p>Incorporated as a Georgia nonprofit. Our 501(c)(3) application is with the IRS.</p>
+                        <p><strong>First Capital Project:</strong> A new back deck at the clubhouse, in partnership with the City. <a href="/pledge" style="color: var(--accent-orange); font-weight: 600;">Pledge your support.</a></p>
+                        <p>Continue the annual Candler Park Golf Classic.</p>
                     </div>
                 </div>
                 <div class="timeline-item right">
                     <div class="content">
-                        <h3>Soon (2026)</h3>
-                        <p>Run regular food, beverage, and coffee pop ups.</p>
-                        <p>Expand community events and volunteer grounds days.</p>
-                        <p>Complete course and facility master planning with an architect.</p>
+                        <h3>Next (2027)</h3>
+                        <p>Build the back deck once funding and City approvals are in place.</p>
+                        <p>Run regular coffee, food, and community pop ups, plus volunteer grounds days.</p>
+                        <p>Plan the facility and course with the City as part of its master planning.</p>
                     </div>
                 </div>
                 <div class="timeline-item left">
                     <div class="content">
-                        <h3>Ultimately (2027+)</h3>
+                        <h3>Ultimately (2028+)</h3>
                         <p>Launch capital campaign (~$4 million) for renovation.</p>
                         <p>Begin phased construction while keeping the course playable.</p>
                         <p>Implement long-term stewardship programs.</p>
@@ -972,8 +992,8 @@
                         <p>Grow the Candler Park Golf Classic as a signature neighborhood event.</p>
                     </div>
                     <div class="plan-item">
-                        <h4>Patio Project</h4>
-                        <p>Partnering with the city on a ~$100k renovation to turn the back clubhouse area into a place people actually want to sit.</p>
+                        <h4>Back Deck Project</h4>
+                        <p>Partnering with the City to turn the back of the clubhouse into a place people actually want to sit. Our first goal is $50,000 in pledges. <a href="/pledge" style="color: var(--accent-orange); font-weight: 600;">Make a pledge.</a></p>
                     </div>
                     <div class="plan-item">
                         <h4>Pop Ups & Events</h4>
@@ -1007,16 +1027,20 @@
     <section class="board-section">
         <div class="container">
             <div class="section-title">
-                <h2>Founding Board</h2>
+                <h2>Board and Founders</h2>
                 <p>Neighbors, parents, and regulars.</p>
             </div>
             <div class="board-list">
-                <span class="board-member">Greg Hutcheson</span>
-                <span class="board-member">Matthew Hall</span>
+                <span class="board-member">Ontario Smith <span class="board-role">Chair</span></span>
+                <span class="board-member">Greg Hutcheson <span class="board-role">Vice Chair</span></span>
+                <span class="board-member">Cara Castellana Kreisman <span class="board-role">Secretary</span></span>
+                <span class="board-member">Matthew Hall <span class="board-role">Treasurer</span></span>
+            </div>
+            <p class="founders-label">Founding members</p>
+            <div class="board-list board-list-founders">
                 <span class="board-member">Anna Freeman</span>
                 <span class="board-member">Jeremy Freeman</span>
                 <span class="board-member">Zac Toy</span>
-                <span class="board-member">Ontario Smith</span>
             </div>
             <p>Working in partnership with the Candler Park Conservancy, Park Pride, and the City of Atlanta.</p>
         </div>
@@ -1045,7 +1069,9 @@
 
         <div id="donate" class="donate-cta">
             <h2>Donate</h2>
-            <p>Until our 501(c)(3) is live, we are fiscally sponsored by Park Pride.</p>
+            <p><strong>Pledge to the back deck.</strong> We can't accept gifts directly until our 501(c)(3) is approved, but you can make a non-binding pledge today. We'll follow up when we're ready.</p>
+            <a href="/pledge" class="btn" style="text-align: center; margin-bottom: 2rem;">Make a Pledge</a>
+            <p>Until our 501(c)(3) is approved, Park Pride is our fiscal sponsor.</p>
             
             <div class="donate-box">
                 <p>To make a tax deductible donation today:</p>
@@ -1066,6 +1092,7 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Candler Park Golf Trust. All rights reserved.</p>
+            <p>Candler Park Golf Trust, Inc. is a Georgia nonprofit corporation. EIN 43-2521789.</p>
             <p>Candler Park Golf Course - Atlanta, GA</p>
         </div>
     </footer>
