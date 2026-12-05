@@ -11,7 +11,7 @@
     <meta property="og:url" content="https://candlerparkgolftrust.com/pledge">
     <meta property="og:title" content="Pledge to the Back Deck | Candler Park Golf Trust">
     <meta property="og:description" content="For the course's 100th year, help build a back deck for the neighborhood. Make a non-binding pledge today.">
-    <meta property="og:image" content="https://candlerparkgolftrust.com/public/img/deck/vision-night.webp">
+    <meta property="og:image" content="https://candlerparkgolftrust.com/public/img/deck/concert.webp">
     <meta property="og:site_name" content="Candler Park Golf Trust">
     <meta name="twitter:card" content="summary_large_image">
 
@@ -87,7 +87,7 @@
         /* HERO */
         .hero {
             color: var(--white);
-            background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.6)), url('/public/img/deck/vision-night.webp');
+            background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.6)), url('/public/img/deck/concert.webp');
             background-size: cover;
             background-position: center;
             padding: 6rem 0 4rem;
@@ -136,7 +136,7 @@
         .phase p { margin: 0; }
 
         .eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 0.75rem; }
-        .hero { background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.65)), url('/public/img/deck/vision-night.webp'); padding: 7rem 0 4.5rem; }
+        .hero { background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.65)), url('/public/img/deck/concert.webp'); padding: 7rem 0 4.5rem; }
 
         /* BEFORE / AFTER */
         .compare { position: relative; max-width: 1000px; margin: 0 auto; border-radius: 10px; overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.18); aspect-ratio: 3 / 2; background: #ddd; user-select: none; }
@@ -170,6 +170,23 @@
         .week-card p { margin: 0; font-size: 0.95rem; }
         .night-photo { margin-top: 2.5rem; }
         .night-photo img { border-radius: 10px; box-shadow: 0 15px 40px rgba(0,0,0,0.18); width: 100%; }
+
+
+        /* NEXT UP */
+        .idea-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .idea { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.06); margin: 0; }
+        .idea img { aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
+        .idea figcaption { padding: 1.1rem 1.25rem 1.3rem; color: var(--text-light); font-size: 0.95rem; }
+        .idea figcaption strong { display: block; color: var(--primary-green); font-family: 'Merriweather', serif; font-size: 1.05rem; margin-bottom: 0.3rem; }
+        .pledge-band { background: linear-gradient(180deg, var(--off-white), #efe9da); }
+
+
+        .moments { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .moment { margin: 0; background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .moment img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+        .moment figcaption { padding: 1.1rem 1.4rem 1.3rem; color: var(--text-light); }
+        .moment .day { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-orange); }
+        .moment strong { display: block; font-family: 'Merriweather', serif; color: var(--primary-green); font-size: 1.2rem; margin: 0.2rem 0 0.3rem; }
 
         /* FORM */
         .form-wrap { max-width: 760px; margin: 0 auto; background: var(--white); border-radius: 8px; padding: 2.5rem; box-shadow: 0 5px 20px rgba(0,0,0,0.06); }
@@ -220,7 +237,7 @@
             .form-wrap { padding: 1.75rem 1.25rem; }
             .nav-logo span { font-size: 0.85rem; }
             section { padding: 3rem 0; }
-            .history-grid, .week-grid { grid-template-columns: 1fr; }
+            .history-grid, .week-grid, .idea-grid, .moments { grid-template-columns: 1fr; }
             .history h2 { font-size: 1.9rem; }
             .compare { aspect-ratio: 4 / 3; }
 
@@ -268,7 +285,7 @@
                 <p>Drag the slider to see what your pledge builds.</p>
             </div>
             <div class="compare" style="--pos: 50%;">
-                <img src="/public/img/deck/vision-night.webp" alt="Concept rendering: a two-level wood deck with picnic tables and string lights behind the brick clubhouse" class="compare-after">
+                <img src="/public/img/deck/deck-after.webp" alt="Concept rendering: the same view with a two-level wood deck, string lights, picnic tables, a cornhole area, and the practice net removed to open the view to the course" class="compare-after">
                 <div class="compare-before-wrap">
                     <img src="/public/img/deck/today.webp" alt="Today: a bare concrete slab, dirt patches, and worn lawn behind the clubhouse" class="compare-before">
                 </div>
@@ -277,93 +294,11 @@
                 <div class="compare-handle" aria-hidden="true"><span>&#8596;</span></div>
                 <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Compare the area behind the clubhouse today with the deck concept">
             </div>
-            <p class="caption">Concept renderings by Trust volunteers. Final design, size, and materials depend on the builder's plans and City review.</p>
+            <p class="caption">Concept renderings, made with AI from photos of the site. Final design, size, and materials depend on the builder's plans and City review.</p>
         </div>
     </section>
 
-    <section class="history">
-        <div class="container history-grid">
-            <div>
-                <p class="eyebrow">100 years ago this season</p>
-                <h2>Built so Lucy could play.</h2>
-                <p>In the 1920s, women couldn't play at nearby Druid Hills. So Asa Candler gave the land for a public nine where his daughter Lucy could. Landscape designer Helen Smith laid out the holes, and the course opened in 1926.</p>
-                <p>A century later it's still walking-only, casual, and open to anyone for about the price of lunch. What it's missing is a place to linger. That's the deck.</p>
-            </div>
-            <div class="stats">
-                <div><strong>1926</strong><span>Opened for Lucy Candler</span></div>
-                <div><strong>32,000</strong><span>Rounds played in 2025</span></div>
-                <div><strong>$9</strong><span>Weekday resident green fee</span></div>
-                <div><strong>~50</strong><span>Neighbors the deck will hold</span></div>
-            </div>
-        </div>
-    </section>
-
-    <section class="white">
-        <div class="container plan-grid">
-            <div>
-                <img src="/public/img/deck/plan.webp" alt="Plan sketch: upper deck at the clubhouse, one step down to a lower deck, then a slate-chip play area by the golf net" loading="lazy" class="plan-img">
-            </div>
-            <div>
-                <h3>What we're building</h3>
-                <ul class="check-list">
-                    <li><strong>Two deck levels</strong>, each about 12 feet deep. The upper level sits over the existing concrete terrace, one step up from the lower.</li>
-                    <li><strong>Room for about 50</strong>: easy for 15 on a weekday, still working for a league night or the Golf Classic.</li>
-                    <li><strong>A slate-chip play area</strong> by the net for cornhole and lawn games, so the rest of the lawn stays green.</li>
-                    <li><strong>Seating and string lights</strong>, so the post-round hang runs past sunset.</li>
-                    <li><strong>A safer stair</strong> that lands away from the tables, and room around the big oak so its roots stay healthy.</li>
-                </ul>
-                <p>The $50,000 goal covers the deck, seating, and lighting. Target: open in spring 2027, once the City signs off.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="week">
-        <div class="container">
-            <div class="section-title">
-                <h2>A week on the deck</h2>
-                <p>What we picture once it's built.</p>
-            </div>
-            <div class="week-grid">
-                <div class="week-card"><span class="day">Sunday</span><h3>Coffee morning</h3><p>Walk over before the first tee time and stay for a second cup.</p></div>
-                <div class="week-card"><span class="day">Wednesday</span><h3>Twilight league</h3><p>Nine holes, then the deck. Winners buy the first round.</p></div>
-                <div class="week-card"><span class="day">Thursday</span><h3>Music under the lights</h3><p>A local band on the deck and a crowd on the lawn.</p></div>
-                <div class="week-card"><span class="day">Friday</span><h3>Family night</h3><p>Five-hole loops for the kids, cornhole and dinner for everyone.</p></div>
-                <div class="week-card"><span class="day">Saturday</span><h3>Parties and meetups</h3><p>Birthdays, team gatherings, and the Golf Classic after-party.</p></div>
-                <div class="week-card"><span class="day">Every day</span><h3>A place to sit</h3><p>Shade, a table, and a view of the course. Nothing fancy.</p></div>
-            </div>
-            <div class="night-photo">
-                <img src="/public/img/deck/vision-day.webp" alt="Concept rendering by day: two deck levels with picnic tables, planters, and a slate-chip cornhole area beside the golf net" loading="lazy">
-            </div>
-        </div>
-    </section>
-
-    <section class="white">
-        <div class="container">
-            <div class="section-title">
-                <h2>The deck is step one</h2>
-                <p>Start small, prove it works, then go big.</p>
-            </div>
-            <div class="phases">
-                <div class="phase now">
-                    <span class="tag">Spring 2027</span>
-                    <h3>Make it welcoming</h3>
-                    <p>The back deck, new plantings around the clubhouse, lighting, and a land survey.</p>
-                </div>
-                <div class="phase">
-                    <span class="tag">2028</span>
-                    <h3>Activate the place</h3>
-                    <p>A clubhouse refresh, an outdoor snack shop, and hiring an architect for the course.</p>
-                </div>
-                <div class="phase">
-                    <span class="tag">2030</span>
-                    <h3>Rebuild the course</h3>
-                    <p>New greens, tees, irrigation, and drainage, restoring Helen Smith's nine for the next 100 years.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="pledge">
+    <section id="pledge" class="pledge-band">
         <div class="container">
             <div class="section-title">
                 <h2>Make a Pledge</h2>
@@ -440,6 +375,98 @@
                     <h3>Thank you!</h3>
                     <p>Your pledge is in. We'll be in touch when we're ready to accept gifts, and before then with updates on the design and the open house.</p>
                     <a href="/" class="btn">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="history">
+        <div class="container history-grid">
+            <div>
+                <p class="eyebrow">100 years ago this season</p>
+                <h2>Built so Lucy could play.</h2>
+                <p>In the 1920s, women couldn't play at nearby Druid Hills. So Asa Candler gave the land for a public nine where his daughter Lucy could. Landscape designer Helen Smith laid out the holes, and the course opened in 1926.</p>
+                <p>A century later it's still walking-only, casual, and open to anyone for about the price of lunch. What it's missing is a place to linger. That's the deck.</p>
+            </div>
+            <div class="stats">
+                <div><strong>1926</strong><span>Opened for Lucy Candler</span></div>
+                <div><strong>32,000</strong><span>Rounds played in 2025</span></div>
+                <div><strong>$9</strong><span>Weekday resident green fee</span></div>
+                <div><strong>~50</strong><span>Neighbors the deck will hold</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="white">
+        <div class="container plan-grid">
+            <div>
+                <img src="/public/img/deck/plan.webp" alt="Plan sketch: upper deck at the clubhouse, one step down to a lower deck, then a slate-chip play area by the golf net" loading="lazy" class="plan-img">
+            </div>
+            <div>
+                <h3>What we're building</h3>
+                <ul class="check-list">
+                    <li><strong>Two deck levels</strong>, each about 12 feet deep. The upper level sits over the existing concrete terrace, one step up from the lower.</li>
+                    <li><strong>Room for about 50</strong>: easy for 15 on a weekday, still working for a league night or the Golf Classic.</li>
+                    <li><strong>A slate-chip play area</strong> by the net for cornhole and lawn games, so the rest of the lawn stays green.</li>
+                    <li><strong>Seating and string lights</strong>, so the post-round hang runs past sunset.</li>
+                    <li><strong>Take down the practice nets</strong>, so the deck looks out over the course instead of a wall of netting.</li>
+                    <li><strong>A safer stair</strong> that lands away from the tables, and room around the big oak so its roots stay healthy.</li>
+                </ul>
+                <p>The $50,000 goal covers the deck, seating, and lighting. Target: open in spring 2027, once the City signs off.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="week">
+        <div class="container">
+            <div class="section-title">
+                <h2>A week on the deck</h2>
+                <p>Concerts, movies, food trucks, and coffee. What we picture once it's built.</p>
+            </div>
+            <div class="moments">
+                <figure class="moment"><img src="/public/img/deck/concert.webp" alt="Concept rendering: a band playing on the deck at dusk with neighbors on the deck and lawn" loading="lazy"><figcaption><span class="day">Thursday</span><strong>Music under the lights</strong>A local band on the deck and a crowd on the lawn.</figcaption></figure>
+                <figure class="moment"><img src="/public/img/deck/food-truck.webp" alt="Concept rendering: a food truck beside the deck at sunset with families at picnic tables" loading="lazy"><figcaption><span class="day">Friday</span><strong>Food truck night</strong>Dinner after nine holes, cornhole for the kids.</figcaption></figure>
+                <figure class="moment"><img src="/public/img/deck/movie-night.webp" alt="Concept rendering: a family movie night on an inflatable screen on the lawn beside the deck" loading="lazy"><figcaption><span class="day">Saturday</span><strong>Movie night</strong>Blankets on the lawn and a screen facing the course.</figcaption></figure>
+                <figure class="moment"><img src="/public/img/deck/coffee-morning.webp" alt="Concept rendering: a Sunday coffee morning on the deck with neighbors, strollers, and golfers" loading="lazy"><figcaption><span class="day">Sunday</span><strong>Coffee morning</strong>Walk over before the first tee time and stay for a second cup.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="next-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>And once the deck is built</h2>
+                <p>Ideas the group is excited about for the next phase.</p>
+            </div>
+            <div class="idea-grid">
+                <figure class="idea"><img src="/public/img/deck/deck-snack-window.webp" alt="Concept rendering: a snack window under the striped awning at the back of the clubhouse, opening onto the deck" loading="lazy"><figcaption><strong>A snack window on the deck</strong>Hot dogs, ice cream, and a cold drink after the ninth hole.</figcaption></figure>
+                <figure class="idea"><img src="/public/img/deck/snack-shop.webp" alt="Concept rendering: a small cottage-style snack shop beside the clubhouse" loading="lazy"><figcaption><strong>Or a cottage snack shop</strong>A small outbuilding that matches the clubhouse.</figcaption></figure>
+                <figure class="idea"><img src="/public/img/deck/putting-green.webp" alt="Concept rendering: a short putting course winding through planted beds beside the clubhouse" loading="lazy"><figcaption><strong>A putting course</strong>A short loop for kids, families, and anyone waiting on a tee time.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="white">
+        <div class="container">
+            <div class="section-title">
+                <h2>The deck is step one</h2>
+                <p>Start small, prove it works, then go big.</p>
+            </div>
+            <div class="phases">
+                <div class="phase now">
+                    <span class="tag">Spring 2027</span>
+                    <h3>Make it welcoming</h3>
+                    <p>The back deck, new plantings around the clubhouse, lighting, and a land survey.</p>
+                </div>
+                <div class="phase">
+                    <span class="tag">2028</span>
+                    <h3>Activate the place</h3>
+                    <p>A clubhouse refresh, an outdoor snack shop, and hiring an architect for the course.</p>
+                </div>
+                <div class="phase">
+                    <span class="tag">2030</span>
+                    <h3>Rebuild the course</h3>
+                    <p>New greens, tees, irrigation, and drainage, restoring Helen Smith's nine for the next 100 years.</p>
                 </div>
             </div>
         </div>
