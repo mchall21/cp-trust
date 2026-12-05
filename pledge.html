@@ -376,7 +376,7 @@
 
     <script>
         // Google Apps Script web app that records pledges in the Trust's pledge sheet.
-        const PLEDGE_API = 'PLEDGE_API_URL';
+        const PLEDGE_API = 'https://script.google.com/macros/s/AKfycbzVrX0J-TIeWNqbBGdGp6UcEL7n4BtzZsnNzPhh61krwGSNyQ4Rqby-KtqtZl41cuV9/exec';
         const GOAL = 50000;
 
         const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
@@ -431,7 +431,7 @@
             if (amount < 1) problems.push('a pledge amount');
             if (!form.ack.checked) problems.push('the non-binding acknowledgment');
             if (problems.length) {
-                err.textContent = 'Please add ' + problems.join(', ') + '.';
+                err.textContent = 'Please add ' + (problems.length > 1 ? problems.slice(0, -1).join(', ') + ' and ' + problems[problems.length - 1] : problems[0]) + '.';
                 err.style.display = 'block';
                 return;
             }
