@@ -614,6 +614,27 @@
             color: rgba(255,255,255,0.9);
         }
 
+        .donate-embed {
+            padding: 1rem;
+        }
+
+        .zeffy-frame {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 760px;
+            border-radius: 6px;
+            background: #fff;
+        }
+
+        .zeffy-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
         /* --- FOOTER --- */
         footer {
             background: #1a2e20;
@@ -1068,17 +1089,15 @@
 
         <div id="donate" class="donate-cta">
             <h2>Donate</h2>
-            <p>Candler Park Golf Trust is a 501(c)(3) tax-exempt public charity. Donations are tax-deductible to the extent allowed by law. While we set up direct giving, Park Pride continues to accept gifts on our behalf.</p>
-            
-            <div class="donate-box">
-                <p>To make a tax-deductible donation today:</p>
-                <ol>
-                    <li>Click the button below to visit Park Pride.</li>
-                    <li>In "Name of Park", select <strong>"City Golf"</strong>.</li>
-                    <li>In comments, write <strong>"For Candler Park Golf Course"</strong>.</li>
-                </ol>
-                <a href="https://parkpride.org/we-can-help/fiscal-sponsor/donate-to-a-local-park/" target="_blank" class="btn btn-outline" style="width: 100%; text-align: center;">Donate via Park Pride</a>
+            <p>Candler Park Golf Trust is a 501(c)(3) tax-exempt public charity (EIN 43-2521789). Donations are tax-deductible to the extent allowed by law, and you'll get a tax receipt by email.</p>
+
+            <div class="donate-box donate-embed">
+                <div class="zeffy-frame">
+                    <iframe title="Donation form powered by Zeffy" src="https://www.zeffy.com/en-US/embed/donation-form/donate-to-change-livessupport-candler-park-golf-course" allowpaymentrequest allowtransparency="true" loading="lazy"></iframe>
+                </div>
+                <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-livessupport-candler-park-golf-course" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; margin-top: 1rem;">Open the donation form in a new tab</a>
             </div>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">We use Zeffy, which charges our nonprofit no fees, so 100% of your gift goes to the Trust. Zeffy may ask you for an optional tip to them at checkout; you can set it to $0.</p>
             <p style="margin-top: 1rem; font-size: 0.9rem;">For larger gifts or capital campaign inquiries, please email us directly.</p>
         </div>
     </section>
@@ -1143,6 +1162,10 @@
         "foundingDate": "2025",
         "taxID": "43-2521789",
         "nonprofitStatus": "Nonprofit501c3",
+        "potentialAction": {
+            "@type": "DonateAction",
+            "target": "https://www.zeffy.com/en-US/donation-form/donate-to-change-livessupport-candler-park-golf-course"
+        },
         "keywords": ["Candler Park", "golf course", "Atlanta", "nonprofit", "public golf", "municipal golf", "community"],
         "sameAs": []
     }
