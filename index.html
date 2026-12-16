@@ -550,81 +550,107 @@
             margin-top: 1rem;
         }
 
-        /* --- GET INVOLVED & DONATE --- */
-        .action-section {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
+        [hidden] { display: none !important; }
+
+        /* --- DONATE --- */
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
         }
 
-        .get-involved {
-            padding: 5rem 3rem;
-            background: #f4f4f4;
-        }
-        
-        .get-involved h2 {
-            font-size: 2.2rem;
-            color: var(--text-dark);
-            margin-bottom: 2rem;
-        }
-
-        .involve-list li {
-            margin-bottom: 1.5rem;
-        }
-
-        .involve-list h4 {
-            color: var(--accent-orange);
-            margin-bottom: 0.2rem;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .donate-cta {
-            padding: 5rem 3rem;
+        .donate-band {
+            padding: var(--padding-section);
             background: var(--primary-green);
             color: var(--white);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
         }
 
-        .donate-cta h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1.5rem;
+        .donate-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5rem;
+            align-items: start;
         }
 
-        .donate-cta p {
-            color: rgba(255,255,255,0.9);
+        .donate-pitch h2 {
+            font-size: 2.6rem;
+            margin-bottom: 1.25rem;
         }
 
-        .donate-box {
-            background: rgba(255,255,255,0.1);
+        .donate-pitch p {
+            color: rgba(255,255,255,0.88);
+        }
+
+        .donate-lede {
+            font-size: 1.15rem;
+        }
+
+        .donate-points li {
+            position: relative;
+            padding-left: 1.75rem;
+            margin-bottom: 1rem;
+            color: rgba(255,255,255,0.88);
+        }
+
+        .donate-points li::before {
+            content: '\2713';
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+            font-weight: 700;
+        }
+
+        .donate-points strong {
+            color: var(--white);
+        }
+
+        .pledge-callout {
+            margin-top: 1.75rem;
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.08);
             border: 1px solid rgba(255,255,255,0.2);
-            padding: 2rem;
             border-radius: 8px;
-            margin-top: 1rem;
         }
 
-        .donate-box ol {
-            margin-left: 1.5rem;
-            margin-bottom: 1.5rem;
-            margin-top: 1rem;
-        }
-        
-        .donate-box li {
-            margin-bottom: 0.5rem;
-            color: rgba(255,255,255,0.9);
+        .pledge-callout h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--accent-gold);
+            margin-bottom: 0.4rem;
         }
 
-        .donate-embed {
-            padding: 1rem;
+        .pledge-callout .btn {
+            padding: 0.8rem 1.4rem;
+        }
+
+        .donate-other {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .donate-other h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--accent-gold);
+            margin-bottom: 0.4rem;
+        }
+
+        .donate-other a {
+            color: var(--white);
+            text-decoration: underline;
+            font-weight: 600;
         }
 
         .zeffy-frame {
             position: relative;
             overflow: hidden;
             width: 100%;
-            height: 760px;
-            border-radius: 6px;
+            height: 680px;
+            border-radius: 8px;
             background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
         }
 
         .zeffy-frame iframe {
@@ -633,6 +659,262 @@
             width: 100%;
             height: 100%;
             border: 0;
+        }
+
+        .donate-newtab {
+            display: inline-block;
+            margin-top: 0.9rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.8);
+            text-decoration: underline;
+        }
+
+        .donate-newtab:hover {
+            color: var(--white);
+        }
+
+        /* --- GET INVOLVED --- */
+        .involve-section {
+            padding: var(--padding-section);
+            background: var(--white);
+        }
+
+        .involve-section .section-title h2 {
+            font-size: 2.5rem;
+        }
+
+        .path-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .path-card {
+            background: var(--off-white);
+            border: 1px solid rgba(44, 74, 52, 0.12);
+            border-top: 4px solid var(--secondary-green);
+            border-radius: 8px;
+            padding: 2rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .path-card-accent {
+            border-top-color: var(--accent-orange);
+        }
+
+        .path-card h3 {
+            color: var(--primary-green);
+            font-size: 1.35rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .path-card p {
+            margin-bottom: 1rem;
+        }
+
+        .wg-list {
+            margin-bottom: 1rem;
+        }
+
+        .wg-list li {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .wg-list strong {
+            display: block;
+            color: var(--primary-green);
+        }
+
+        .path-link {
+            margin-top: auto;
+            font-weight: 700;
+            color: var(--accent-orange);
+        }
+
+        .path-link:hover {
+            color: var(--primary-green);
+        }
+
+        .form-card {
+            max-width: 760px;
+            margin: 0 auto;
+            background: var(--off-white);
+            border: 1px solid rgba(44, 74, 52, 0.12);
+            border-radius: 10px;
+            padding: 2.5rem;
+            scroll-margin-top: 90px;
+        }
+
+        .mode-toggle {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+            background: #e9ebe4;
+            padding: 0.35rem;
+            border-radius: 8px;
+            margin-bottom: 1.75rem;
+        }
+
+        .mode-btn {
+            font: inherit;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 0.75rem 1rem;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--text-light);
+            cursor: pointer;
+        }
+
+        .mode-btn.is-active {
+            background: var(--white);
+            color: var(--primary-green);
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+
+        .form-intro {
+            margin-bottom: 1.5rem;
+        }
+
+        .row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .field {
+            margin-bottom: 1.25rem;
+            border: 0;
+        }
+
+        .field label, .field legend {
+            display: block;
+            font-weight: 600;
+            color: var(--primary-green);
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        .field input[type=text], .field input[type=email], .field input[type=tel], .field textarea {
+            width: 100%;
+            font: inherit;
+            padding: 0.75rem 0.9rem;
+            border: 1px solid #cfd3c9;
+            border-radius: 6px;
+            background: var(--white);
+        }
+
+        .field input:focus, .field textarea:focus {
+            outline: 2px solid var(--secondary-green);
+            border-color: transparent;
+        }
+
+        .field textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .options label {
+            font-weight: 400;
+            color: var(--text-dark);
+            display: flex;
+            gap: 0.6rem;
+            align-items: flex-start;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+        }
+
+        .options input {
+            margin-top: 0.35rem;
+            accent-color: var(--primary-green);
+        }
+
+        .req { color: var(--accent-orange); }
+        .opt { font-weight: 400; color: var(--text-light); font-size: 0.85rem; }
+
+        .hp {
+            position: absolute;
+            left: -9999px;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        .btn-block {
+            width: 100%;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .btn-block:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        .form-error {
+            display: none;
+            margin: 1rem 0 0;
+            color: #a8321e;
+            font-weight: 600;
+        }
+
+        .form-error a { text-decoration: underline; }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 1.5rem 0;
+        }
+
+        .form-success h3 {
+            color: var(--primary-green);
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-strip {
+            max-width: 760px;
+            margin: 2.5rem auto 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .contact-strip h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--accent-orange);
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-strip p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-strip a {
+            color: var(--primary-green);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        @media screen and (max-width: 900px) {
+            .donate-grid, .path-grid {
+                grid-template-columns: 1fr;
+            }
+            .donate-grid { gap: 2rem; }
+        }
+
+        @media screen and (max-width: 600px) {
+            .donate-band, .involve-section { padding: 3.5rem 1rem; }
+            .donate-pitch h2, .involve-section .section-title h2 { font-size: 2rem; }
+            .form-card { padding: 1.5rem 1.1rem; }
+            .row-2, .contact-strip, .mode-toggle { grid-template-columns: 1fr; }
+            .zeffy-frame { height: 720px; }
         }
 
         /* --- FOOTER --- */
@@ -744,7 +1026,7 @@
             }
 
             /* Grid layouts */
-            .intro-grid, .plans-grid, .action-section {
+            .intro-grid, .plans-grid {
                 grid-template-columns: 1fr;
                 gap: 2rem;
             }
@@ -879,6 +1161,7 @@
                 <a href="#about" onclick="closeMenu()">About</a>
                 <a href="#vision" onclick="closeMenu()">Vision</a>
                 <a href="#timeline" onclick="closeMenu()">Timeline</a>
+                <a href="/pledge">Back Deck</a>
                 <a href="#get-involved" onclick="closeMenu()">Get Involved</a>
                 <a href="#donate" class="donate-nav-btn" onclick="closeMenu()">Donate</a>
             </div>
@@ -971,7 +1254,7 @@
                     <div class="content">
                         <h3>Now</h3>
                         <p>Incorporated as a Georgia nonprofit and recognized by the IRS as a 501(c)(3) public charity.</p>
-                        <p><strong>First Capital Project:</strong> A new back deck at the clubhouse, in partnership with the City.</p>
+                        <p><strong>First Capital Project:</strong> A new back deck at the clubhouse, in partnership with the City. <a href="/pledge" style="color: var(--accent-orange); font-weight: 600;">See the plan and pledge &rarr;</a></p>
                         <p>Continue the annual Candler Park Golf Classic.</p>
                     </div>
                 </div>
@@ -1066,39 +1349,154 @@
         </div>
     </section>
 
-    <!-- ACTION SECTION -->
-    <section id="get-involved" class="action-section">
-        <div class="get-involved">
-            <h2>Get Involved</h2>
-            <ul class="involve-list">
-                <li>
-                    <h4>Volunteer</h4>
-                    <p>Help with events, coffee pop ups, and clean up days.</p>
-                </li>
-                <li>
-                    <h4>Join a Working Group</h4>
-                    <p>Committees forming for fundraising, programming, and improvements.</p>
-                </li>
-                <li>
-                    <h4>Host Something</h4>
-                    <p>Consider the course for your next birthday party or meetup.</p>
-                </li>
-            </ul>
-            <p><strong>Contact Us:</strong> <a href="mailto:candlerparkgolftrust@gmail.com" style="color: var(--primary-green); font-weight: bold; text-decoration: underline;">candlerparkgolftrust@gmail.com</a></p>
-        </div>
-
-        <div id="donate" class="donate-cta">
-            <h2>Donate</h2>
-            <p>Candler Park Golf Trust is a 501(c)(3) tax-exempt public charity (EIN 43-2521789). Donations are tax-deductible to the extent allowed by law, and you'll get a tax receipt by email.</p>
-
-            <div class="donate-box donate-embed">
+    <!-- DONATE -->
+    <section id="donate" class="donate-band">
+        <div class="container donate-grid">
+            <div class="donate-pitch">
+                <p class="eyebrow">Support the course</p>
+                <h2>Give to Candler Park Golf</h2>
+                <p class="donate-lede">Your gift goes straight to the course. First up is a new back deck at the clubhouse, then pop ups, kids clinics, volunteer grounds days, and planning the long-term renovation with the City.</p>
+                <ul class="donate-points">
+                    <li><strong>Tax-deductible.</strong> Candler Park Golf Trust, Inc. is a 501(c)(3) public charity (EIN 43-2521789). You'll get a tax receipt by email.</li>
+                    <li><strong>100% reaches the Trust.</strong> We use Zeffy, which charges nonprofits no fees. It asks for an optional tip to Zeffy at checkout, which you can set to $0.</li>
+                    <li><strong>Monthly helps most.</strong> A small monthly gift gives us steady money to plan around.</li>
+                </ul>
+                <div class="pledge-callout">
+                    <h4>Prefer to pledge?</h4>
+                    <p>Pledge toward the back deck now and pay later. We only collect once pledges pass $50,000 and the project is shovel ready.</p>
+                    <a href="/pledge" class="btn">See the deck and pledge</a>
+                </div>
+                <div class="donate-other">
+                    <h4>Other ways to give</h4>
+                    <p>Larger gifts, stock, donor-advised funds, employer matching, or a company sponsorship: <a href="#partner-form" data-mode="company" class="js-mode">talk to the board</a> or email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a>.</p>
+                </div>
+            </div>
+            <div class="donate-form-col">
                 <div class="zeffy-frame">
                     <iframe title="Donation form powered by Zeffy" src="https://www.zeffy.com/en-US/embed/donation-form/donate-to-change-livessupport-candler-park-golf-course" allowpaymentrequest allowtransparency="true" loading="lazy"></iframe>
                 </div>
-                <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-livessupport-candler-park-golf-course" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%; text-align: center; margin-top: 1rem;">Open the donation form in a new tab</a>
+                <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-livessupport-candler-park-golf-course" target="_blank" rel="noopener" class="donate-newtab">Trouble with the form? Open it in a new tab &rarr;</a>
             </div>
-            <p style="margin-top: 1rem; font-size: 0.9rem;">We use Zeffy, which charges our nonprofit no fees, so 100% of your gift goes to the Trust. Zeffy may ask you for an optional tip to them at checkout; you can set it to $0.</p>
-            <p style="margin-top: 1rem; font-size: 0.9rem;">For larger gifts or capital campaign inquiries, please email us directly.</p>
+        </div>
+    </section>
+
+    <!-- GET INVOLVED -->
+    <section id="get-involved" class="involve-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get Involved</h2>
+                <p>Pick a way in. Tell us a little about yourself and a board member will follow up.</p>
+            </div>
+
+            <div class="path-grid">
+                <div class="path-card">
+                    <h3>Volunteer</h3>
+                    <p>Pitch in at the Golf Classic, coffee pop ups, kids clinics, and grounds clean up days. No golf skills needed.</p>
+                    <a href="#partner-form" class="path-link js-mode" data-mode="person" data-pick="Volunteer at events and work days">Sign up to volunteer &rarr;</a>
+                </div>
+                <div class="path-card">
+                    <h3>Join a working group</h3>
+                    <p>Small groups of neighbors doing the real work, meeting about once a month:</p>
+                    <ul class="wg-list">
+                        <li><strong>Fundraising</strong> donors, grants, and the Golf Classic</li>
+                        <li><strong>Programming</strong> pop ups, clinics, leagues, and women's golf</li>
+                        <li><strong>Improvements</strong> the back deck, course conditions, and the master plan</li>
+                    </ul>
+                    <a href="#partner-form" class="path-link js-mode" data-mode="person" data-pick="Fundraising working group">Join a working group &rarr;</a>
+                </div>
+                <div class="path-card path-card-accent">
+                    <h3>Businesses and sponsors</h3>
+                    <p>Sponsor the Golf Classic or the back deck, match employee gifts, bring your team out for a volunteer day, or donate goods and services.</p>
+                    <a href="#partner-form" class="path-link js-mode" data-mode="company">Request a meeting with the board &rarr;</a>
+                </div>
+            </div>
+
+            <div class="form-card" id="partner-form">
+                <div class="mode-toggle" role="tablist" aria-label="Who is reaching out">
+                    <button type="button" role="tab" class="mode-btn is-active" data-mode="person" aria-selected="true">I'm a neighbor or golfer</button>
+                    <button type="button" role="tab" class="mode-btn" data-mode="company" aria-selected="false">I'm with a business or organization</button>
+                </div>
+
+                <form id="interestForm" novalidate>
+                    <p class="form-intro" data-show="person">Let us know how you'd like to help. We'll add you to the list and reach out when the next work day, event, or working group meeting is set.</p>
+                    <p class="form-intro" data-show="company" hidden>Tell us about your organization and what you have in mind. A board member will reply within a few business days to set up a time to meet.</p>
+
+                    <div class="row-2" data-show="company" hidden>
+                        <div class="field">
+                            <label for="if-org">Company or organization <span class="req">*</span></label>
+                            <input type="text" id="if-org" name="org" autocomplete="organization">
+                        </div>
+                        <div class="field">
+                            <label for="if-title">Your role</label>
+                            <input type="text" id="if-title" name="title" autocomplete="organization-title">
+                        </div>
+                    </div>
+
+                    <div class="row-2">
+                        <div class="field">
+                            <label for="if-name">Name <span class="req">*</span></label>
+                            <input type="text" id="if-name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="if-email">Email <span class="req">*</span></label>
+                            <input type="email" id="if-email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="if-phone">Phone <span class="opt">(optional)</span></label>
+                        <input type="tel" id="if-phone" name="phone" autocomplete="tel">
+                    </div>
+
+                    <fieldset class="field options" data-show="person">
+                        <legend>I'm interested in <span class="req">*</span></legend>
+                        <label><input type="checkbox" name="interests" value="Volunteer at events and work days"> Volunteering at events and work days</label>
+                        <label><input type="checkbox" name="interests" value="Fundraising working group"> Fundraising working group</label>
+                        <label><input type="checkbox" name="interests" value="Programming working group"> Programming working group</label>
+                        <label><input type="checkbox" name="interests" value="Improvements working group"> Improvements working group</label>
+                        <label><input type="checkbox" name="interests" value="Hosting an event at the course"> Hosting a party or meetup at the course</label>
+                        <label><input type="checkbox" name="interests" value="Email updates only"> Just send me updates</label>
+                    </fieldset>
+
+                    <fieldset class="field options" data-show="company" hidden>
+                        <legend>What would you like to talk about? <span class="req">*</span></legend>
+                        <label><input type="checkbox" name="topics" value="Sponsorship"> Sponsoring the Golf Classic or the back deck</label>
+                        <label><input type="checkbox" name="topics" value="Corporate gift or matching"> A corporate gift or employee matching</label>
+                        <label><input type="checkbox" name="topics" value="Team volunteer day"> A team volunteer day</label>
+                        <label><input type="checkbox" name="topics" value="In-kind donation"> Donating goods or services</label>
+                        <label><input type="checkbox" name="topics" value="Something else"> Something else</label>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="if-note"><span data-show="person">Anything you'd like us to know?</span><span data-show="company" hidden>Tell us more, and a few times that work for a call or coffee</span> <span class="opt">(optional)</span></label>
+                        <textarea id="if-note" name="note"></textarea>
+                    </div>
+
+                    <div class="hp" aria-hidden="true">
+                        <label for="if-website">Website</label>
+                        <input type="text" id="if-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="btn btn-block" id="interestBtn">Sign me up</button>
+                    <p class="form-error" id="interestError" role="alert"></p>
+                </form>
+
+                <div class="form-success" id="interestSuccess" tabindex="-1">
+                    <h3>Thank you!</h3>
+                    <p id="interestSuccessText">You're on the list. A board member will be in touch soon.</p>
+                </div>
+            </div>
+
+            <div class="contact-strip">
+                <div>
+                    <h4>Questions?</h4>
+                    <p>Email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a>. A board member reads every message.</p>
+                </div>
+                <div>
+                    <h4>Board</h4>
+                    <p>Ontario Smith (Chair), Greg Hutcheson (Vice Chair), Cara Castellana Kreisman (Secretary), Matthew Hall (Treasurer)</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1138,6 +1536,107 @@
                 closeMenu();
             }
         });
+
+        // --- Get Involved form ---
+        (function () {
+            const API = 'https://script.google.com/macros/s/AKfycbzVrX0J-TIeWNqbBGdGp6UcEL7n4BtzZsnNzPhh61krwGSNyQ4Rqby-KtqtZl41cuV9/exec';
+            const TRUST_EMAIL = 'candlerparkgolftrust@gmail.com';
+            const form = document.getElementById('interestForm');
+            const btn = document.getElementById('interestBtn');
+            const err = document.getElementById('interestError');
+            const card = document.getElementById('partner-form');
+            let mode = 'person';
+
+            function setMode(next) {
+                mode = next;
+                card.querySelectorAll('.mode-btn').forEach(b => {
+                    const on = b.dataset.mode === mode;
+                    b.classList.toggle('is-active', on);
+                    b.setAttribute('aria-selected', on);
+                });
+                card.querySelectorAll('[data-show]').forEach(el => { el.hidden = el.dataset.show !== mode; });
+                document.getElementById('if-org').required = mode === 'company';
+                btn.textContent = mode === 'company' ? 'Request a meeting with the board' : 'Sign me up';
+                err.style.display = 'none';
+            }
+
+            card.querySelectorAll('.mode-btn').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+
+            document.querySelectorAll('.js-mode').forEach(a => a.addEventListener('click', () => {
+                setMode(a.dataset.mode);
+                if (a.dataset.pick) {
+                    const box = form.querySelector('input[name=interests][value="' + a.dataset.pick + '"]');
+                    if (box) box.checked = true;
+                }
+            }));
+
+            function checked(name) {
+                return [...form.querySelectorAll('input[name=' + name + ']:checked')].map(c => c.value);
+            }
+
+            function showError(msg, payload) {
+                let html = msg;
+                if (payload) {
+                    const subject = payload.kind === 'meeting' ? 'Meeting request: ' + (payload.org || payload.name) : 'Getting involved: ' + payload.name;
+                    const body = [
+                        'Name: ' + payload.name,
+                        'Email: ' + payload.email,
+                        payload.phone ? 'Phone: ' + payload.phone : '',
+                        payload.org ? 'Organization: ' + payload.org + (payload.title ? ' (' + payload.title + ')' : '') : '',
+                        'Interested in: ' + payload.interests.join(', '),
+                        payload.note ? '\n' + payload.note : ''
+                    ].filter(Boolean).join('\n');
+                    html += ' <a href="mailto:' + TRUST_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body) + '">Send it by email instead</a>.';
+                }
+                err.innerHTML = html;
+                err.style.display = 'block';
+            }
+
+            form.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                err.style.display = 'none';
+                const payload = {
+                    kind: mode === 'company' ? 'meeting' : 'interest',
+                    name: form.name.value.trim(),
+                    email: form.email.value.trim(),
+                    phone: form.phone.value.trim(),
+                    org: mode === 'company' ? form.org.value.trim() : '',
+                    title: mode === 'company' ? form.title.value.trim() : '',
+                    interests: checked(mode === 'company' ? 'topics' : 'interests'),
+                    note: form.note.value.trim(),
+                    website: form.website.value,
+                    page: location.href
+                };
+                if (!payload.name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) return showError('Please add your name and a valid email.');
+                if (mode === 'company' && !payload.org) return showError('Please add your company or organization.');
+                if (!payload.interests.length) return showError(mode === 'company' ? 'Please pick at least one topic.' : 'Please pick at least one way to help.');
+
+                const label = btn.textContent;
+                btn.disabled = true;
+                btn.textContent = 'Sending...';
+                try {
+                    const res = await fetch(API, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(payload)
+                    });
+                    const data = await res.json();
+                    if (!data.ok) throw new Error(data.error || 'failed');
+                    form.style.display = 'none';
+                    card.querySelector('.mode-toggle').style.display = 'none';
+                    document.getElementById('interestSuccessText').textContent = mode === 'company'
+                        ? 'Your request is with the board. Someone will reply to ' + payload.email + ' within a few business days to find a time.'
+                        : "You're on the list. A board member will reach out to " + payload.email + ' about next steps.';
+                    const ok = document.getElementById('interestSuccess');
+                    ok.style.display = 'block';
+                    ok.focus();
+                } catch (e2) {
+                    showError("Sorry, that didn't go through.", payload);
+                    btn.disabled = false;
+                    btn.textContent = label;
+                }
+            });
+        })();
     </script>
 
     <!-- Structured Data -->
