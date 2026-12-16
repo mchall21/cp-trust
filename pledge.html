@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Give the Course a Back Porch | Candler Park Golf Trust</title>
     <meta name="description" content="Make a non-binding pledge toward a new back deck at Candler Park Golf Course, the first community project of the Candler Park Golf Trust.">
-    <meta name="robots" content="noindex, nofollow">
     <link rel="canonical" href="https://candlerparkgolftrust.com/pledge">
 
     <meta property="og:type" content="website">
@@ -180,6 +179,37 @@
         .idea figcaption { padding: 1.1rem 1.25rem 1.3rem; color: var(--text-light); font-size: 0.95rem; }
         .idea figcaption strong { display: block; color: var(--primary-green); font-family: 'Merriweather', serif; font-size: 1.05rem; margin-bottom: 0.3rem; }
         .pledge-band { background: linear-gradient(180deg, var(--off-white), #efe9da); }
+        .promise { margin: 1.25rem 0 0; padding: 0.9rem 1rem; background: #f3f6ef; border-left: 4px solid var(--secondary-green); border-radius: 4px; font-size: 0.95rem; color: var(--text-dark); }
+        .hero-ctas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 1.5rem; }
+        .meter-card .hero-ctas .btn { margin-top: 0; }
+        .btn-ghost { background: transparent; color: var(--primary-green); border-color: var(--primary-green); }
+        .btn-ghost:hover { background: var(--primary-green); color: var(--white); }
+        .choose-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 900px; margin: 0 auto; }
+        .choose-card { background: var(--white); border-radius: 10px; padding: 2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.06); border-top: 4px solid var(--accent-orange); display: flex; flex-direction: column; }
+        .choose-card.give { border-top-color: var(--primary-green); }
+        .choose-card .tag { font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-orange); }
+        .choose-card.give .tag { color: var(--secondary-green); }
+        .choose-card h3 { color: var(--primary-green); font-size: 1.4rem; margin: 0.3rem 0 0.75rem; }
+        .choose-card ul { list-style: none; margin: 0 0 1.5rem; }
+        .choose-card li { padding-left: 1.5rem; position: relative; margin-bottom: 0.6rem; color: var(--text-light); }
+        .choose-card li::before { content: '\2713'; position: absolute; left: 0; color: var(--secondary-green); font-weight: 700; }
+        .choose-card .btn { margin-top: auto; text-align: center; }
+        .give-band { background: var(--primary-green); }
+        .give-band .section-title h2 { color: var(--white); }
+        .give-band .section-title p { color: var(--accent-gold); }
+        .give-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+        .give-grid p, .give-grid li { color: rgba(255,255,255,0.88); }
+        .give-grid ul { list-style: none; margin-bottom: 1.25rem; }
+        .give-grid li { margin-bottom: 0.75rem; padding-left: 1.5rem; position: relative; }
+        .give-grid li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent-gold); font-weight: 700; }
+        .give-grid strong { color: var(--white); }
+        .give-grid a { color: var(--white); }
+        .zeffy-frame { position: relative; overflow: hidden; width: 100%; height: 680px; border-radius: 8px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+        .zeffy-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .newtab { display: inline-block; margin-top: 0.9rem; font-size: 0.9rem; }
+        @media (max-width: 800px) {
+            .choose-grid, .give-grid, .hero-ctas { grid-template-columns: 1fr; }
+        }
 
 
         .moments { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
@@ -261,7 +291,7 @@
         <div class="container">
             <p class="eyebrow">Candler Park Golf Course &middot; 1926&ndash;2026</p>
             <h1>Give the course a back porch.</h1>
-            <p class="lede">For its 100th year, we want to turn the bare terrace behind the clubhouse into a two-level deck under the big oak: string lights, picnic tables, cornhole, and room for about 50 neighbors. Pledge now, and we'll follow up when we can accept gifts.</p>
+            <p class="lede">For its 100th year, we want to turn the bare terrace behind the clubhouse into a two-level deck under the big oak: string lights, picnic tables, cornhole, and room for about 50 neighbors. Pledge now and pay later, or give today.</p>
 
             <div class="meter-card" aria-live="polite">
                 <div class="meter-numbers">
@@ -272,7 +302,11 @@
                     <div class="meter-fill" id="meterFill"></div>
                 </div>
                 <p class="meter-sub" id="meterSub">Be one of the first neighbors to pledge.</p>
-                <a href="#pledge" class="btn">Pledge to the Deck</a>
+                <p class="promise"><strong>Our promise:</strong> we only collect pledges once they pass $50,000 and the deck is shovel ready, with City approval and a builder's plan in hand. Until then, nobody pays a cent.</p>
+                <div class="hero-ctas">
+                    <a href="#pledge" class="btn">Pledge to the Deck</a>
+                    <a href="#give" class="btn btn-ghost">Donate Today</a>
+                </div>
             </div>
         </div>
     </header>
@@ -299,11 +333,42 @@
         </div>
     </section>
 
+    <section id="ways" class="pledge-band" style="padding-bottom: 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Two ways to help</h2>
+                <p>Pick whichever fits you. Both count.</p>
+            </div>
+            <div class="choose-grid">
+                <div class="choose-card">
+                    <span class="tag">Pay later</span>
+                    <h3>Pledge to the deck</h3>
+                    <ul>
+                        <li>No payment today, and it isn't binding.</li>
+                        <li>We only collect once pledges pass $50,000 and the deck is shovel ready.</li>
+                        <li>If it doesn't come together, you owe nothing.</li>
+                    </ul>
+                    <a href="#pledge" class="btn">Make a Pledge</a>
+                </div>
+                <div class="choose-card give">
+                    <span class="tag">Give today</span>
+                    <h3>Donate now</h3>
+                    <ul>
+                        <li>Tax-deductible today, with a receipt by email.</li>
+                        <li>One-time or monthly, any amount.</li>
+                        <li>Funds the Trust's work, from the deck to pop ups and clinics.</li>
+                    </ul>
+                    <a href="#give" class="btn btn-ghost">Donate Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="pledge" class="pledge-band">
         <div class="container">
             <div class="section-title">
                 <h2>Make a Pledge</h2>
-                <p>Non-binding. No payment today.</p>
+                <p>Non-binding. No payment until we pass $50,000 and are shovel ready.</p>
             </div>
 
             <div class="form-wrap">
@@ -320,8 +385,8 @@
                     </div>
 
                     <div class="field">
-                        <label for="phone">Phone</label>
-                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        <label for="phone">Phone <span class="req">*</span></label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="So we can reach you when it's time">
                     </div>
 
                     <div class="field">
@@ -376,6 +441,31 @@
                     <h3>Thank you!</h3>
                     <p>Your pledge is in. We'll be in touch when we're ready to accept gifts, and before then with updates on the design and the open house.</p>
                     <a href="/" class="btn">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="give" class="give-band">
+        <div class="container">
+            <div class="section-title">
+                <h2>Or donate today</h2>
+                <p>Tax-deductible, and it goes to work right away.</p>
+            </div>
+            <div class="give-grid">
+                <div>
+                    <ul>
+                        <li><strong>Tax-deductible.</strong> Candler Park Golf Trust, Inc. is a 501(c)(3) public charity (EIN 43-2521789). You'll get a tax receipt by email.</li>
+                        <li><strong>100% reaches the Trust.</strong> Zeffy charges us no fees. It asks for an optional tip to Zeffy at checkout, which you can set to $0.</li>
+                        <li><strong>Pledge and give.</strong> Plenty of neighbors do both: a gift now to get things moving, and a pledge toward the deck.</li>
+                    </ul>
+                    <p>Want to give a larger amount, stock, or through a company? Email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a> or <a href="/#partner-form">ask to meet the board</a>.</p>
+                </div>
+                <div>
+                    <div class="zeffy-frame">
+                        <iframe title="Donation form powered by Zeffy" src="https://www.zeffy.com/en-US/embed/donation-form/donate-to-change-livessupport-candler-park-golf-course" allowpaymentrequest allowtransparency="true" loading="lazy"></iframe>
+                    </div>
+                    <a href="https://www.zeffy.com/en-US/donation-form/donate-to-change-livessupport-candler-park-golf-course" target="_blank" rel="noopener" class="newtab" style="color: rgba(255,255,255,0.8);">Trouble with the form? Open it in a new tab &rarr;</a>
                 </div>
             </div>
         </div>
@@ -481,13 +571,13 @@
             <h3>Is my pledge binding?</h3>
             <p>No. A pledge tells us what you intend to give so we can plan and show the City there's real support. You can change or withdraw it at any time by emailing us.</p>
             <h3>When will you ask for the money?</h3>
-            <p>When the project is ready to move. We'll email you first with the final plan and how to give.</p>
+            <p>Only once pledges pass $50,000 and the deck is shovel ready, meaning the City has signed off and we have a builder's plan and price. We'll email you first with the final plan and how to pay. If we don't get there, you owe nothing.</p>
             <h3>Is it tax deductible?</h3>
             <p>Yes. Candler Park Golf Trust, Inc. is a 501(c)(3) tax-exempt public charity (EIN 43-2521789), effective October 22, 2026. A pledge itself is not a deduction. Gifts are tax-deductible to the extent allowed by law once they're made.</p>
             <h3>Who sees my information?</h3>
             <p>Only the Trust's board. We never share or sell it. We won't list your name publicly unless you said we may.</p>
             <h3>Want to give today?</h3>
-            <p>You can donate online now. <a href="/#donate">Give through our donation form.</a> Questions or a larger gift? Email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a>.</p>
+            <p>You can donate online now. <a href="#give">Use the donation form above.</a> Questions or a larger gift? Email <a href="mailto:candlerparkgolftrust@gmail.com">candlerparkgolftrust@gmail.com</a>.</p>
         </div>
     </section>
 
@@ -555,6 +645,7 @@
             const problems = [];
             if (!form.name.value.trim()) problems.push('your name');
             if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())) problems.push('a valid email');
+            if (form.phone.value.replace(/\D/g, '').length < 10) problems.push('a phone number');
             if (amount < 1) problems.push('a pledge amount');
             if (!form.ack.checked) problems.push('the non-binding acknowledgment');
             if (problems.length) {
